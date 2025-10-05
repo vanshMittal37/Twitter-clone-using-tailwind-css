@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>twitter_clone</title>
+    <link
+      rel="shortcut icon"
+      href="https://abs.twimg.com/favicons/twitter-pip.3.ico"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="bg-black text-white">
+    <div class="container flex mx-auto w-full">
+      <div class="first w-16 md:w-[70%]">
+        <div class="flex pl-4 flex-col md:justify-evenly md:items-center items-start text-lg sticky top-0">
+          <div class="logo w-1/2 my-2 cursor-pointer">
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              class="invert w-8 mx-3 r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-1plcrui r-lrvibr r-lrsllp r-1nao33i r-16y2uox r-8kz0gk"
+            >
+              <g>
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                ></path>
+              </g>
+            </svg>
+          </div>
+          <ul class="text-gray-200 flex justify-center md:justify-start md:items-start items-center flex-col">
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> home </span>
+              <div class="font-medium hidden md:block">Home</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> search </span>
+              <div class="font-medium hidden md:block">Explore</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> notifications </span>
+              <div class="font-medium hidden md:block">Notifications</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> mail </span>
+              <div class="font-medium hidden md:block">Messages</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> Explore</span>
+              <div class="font-medium hidden md:block">Grok</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> group </span>
+              <div class="font-medium hidden md:block">Communities</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> crown </span>
+              <div class="font-medium hidden md:block">Premium</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> bolt </span>
+              <div class="font-medium hidden md:block">verified Orgs</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> person </span>
+              <div class="font-medium hidden md:block">Profile</div>
+            </li>
+            <li
+              class="p-2 pl-4 flex gap-4 items-center text-lg hover:bg-gray-800 rounded-full cursor-pointer w-fit"
+            >
+              <span class="material-symbols-outlined"> pending </span>
+              <div class="font-medium hidden md:block">More</div>
+            </li>
+          </ul>
+
+           <div class="button w-full text-center flex justify-evenly my-4">
+                            <button
+                                class="hidden md:block bg-[#1d9bf0] px-20 text-xl rounded-full py-3 text-white">Post</button>
+                            <button class="md:hidden bg-[#1d9bf0]  px-2 md:px-4 text-xl rounded-full py-1 md:py-3 text-white">
+                                <span class="material-symbols-outlined">
+                                    edit
+                                </span>
+                            </button>
+                        </div>
+
+        <div
+          class="profile md:flex items-center justify-end gap-2 p-3 hidden hover:bg-gray-800 rounded-full cursor-pointer w-[70%] mb-4 mx-20"
+        >
+          <img
+            src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+            alt="profile"
+            class="w-10 h-10 rounded-full"
+          />
+          <div class="info flex flex-col">
+            <span class="font-bold text-sm">Vansh Mittal</span>
+            <span class="text-sm text-gray-400">@mvansh322</span>
+          </div>
+          <span class="material-symbols-outlined ml-auto"> more_horiz </span>
+        </div>
+        </div>
+       
+      </div>
+      <div class="second w-[100%] border-[1px] border-x-gray-600 border-y-black">
+        <div
+          class="options flex justify-evenly items-center py-3 border-b-gray-600 border-b-[1px] font-bold cursor-pointer text-gray-400 text-sm sticky top-0 bg-black z-10 opacity-80 backdrop-blur-3xl"
+        >
+          <div class="text-white">For You</div>
+          <div
+            class="blueline bg-blue-600 w-14 h-1 relative top-5 right-36 rounded-full"
+          ></div>
+          <div>Following</div>
+        </div>
+        <div
+          class="whathappen flex gap-4 py-4 px-3 w-full border-b-gray-600 border-b-[1px]"
+        >
+          <div class="profile">
+            <img
+              src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+              alt="image"
+              class="w-10 h-10 rounded-full"
+            />
+          </div>
+          <div class="w-full">
+            <input
+              class="w-full h-7 my-2 text-xl bg-black outline-none text-white"
+              type="text"
+              placeholder="What is happening?!"
+            />
+            <div class="w-[90%] h-[0.2px] bg-gray-700 my-3"></div>
+            <div class="flex justify-between">
+              <div class="blueicons flex gap-2 text-blue-400 items-center">
+                <span class="material-symbols-outlined cursor-pointer text-lg">
+                  image
+                </span>
+                <span class="material-symbols-outlined cursor-pointer text-lg">
+                  gif
+                </span>
+                <span class="material-symbols-outlined cursor-pointer text-lg">
+                  ballot
+                </span>
+                <span class="material-symbols-outlined cursor-pointer text-lg">
+                  sentiment_satisfied
+                </span>
+                <span class="material-symbols-outlined cursor-pointer text-lg">
+                  calendar_month
+                </span>
+                <span class="material-symbols-outlined cursor-pointer text-lg">
+                  pin_drop
+                </span>
+              </div>
+              <div class="postbtn">
+                <button
+                  class="bg-[#1d9bf0] px-6 mx-5 text-sm rounded-full py-1 text-white font-bold"
+                >
+                  Post
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="post flex justify-center items-center place-content-center text-blue-600 border-b-gray-600 border-b-[1px]"
+        >
+          <h2 class="flex items-center justify-start my-1">Show 175 posts</h2>
+        </div>
+        <div class="posts border-b-gray-600 border-b-[1px] mx-2 my-2 flex gap-4">
+          <div class="profile ">
+            <img
+              src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+              alt="image"
+              class="w-[10rem] h-12 rounded-full cursor-pointer"
+            />
+          </div>
+          <div class="content flex flex-col gap-1">
+            <div class="head flex justify-between">
+              <div class="name flex gap-1 cursor-pointer">
+                <div>Barack Obama</div>
+                <div class="text-gray-500">@Barackobama . oct 3</div>
+              </div>
+              <div class="item flex gap-2 text-gray-500 ">
+                <span class="material-symbols-outlined cursor-pointer"> Explore</span>
+                <span class="material-symbols-outlined cursor-pointer"> pending</span>
+              </div>
+            </div>
+            <p class="font-medium text-sm">
+              The best decision I ever made was marrying you, @MichelleObama .
+              For 33 years, I've admired your strength, grace, and determination
+              — and the fact that you look so good doing it all. Happy
+              anniversary!
+            </p>
+            <div class="imgpost my-1">
+              <img src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg" alt="image" class="rounded-lg cursor-pointer">
+            </div>
+            <div class="icons flex justify-between  text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+
+                            </div>
+          </div>
+        </div>
+        <div class="posts border-b-gray-600 border-b-[1px] mx-2 my-2 flex gap-4">
+          <div class="profile">
+            <img
+              src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+              alt="image"
+              class="w-[10rem] h-12 rounded-full cursor-pointer"
+            />
+          </div>
+          <div class="content flex flex-col gap-1">
+            <div class="head flex justify-between">
+              <div class="name flex gap-1 cursor-pointer">
+                <div>Barack Obama</div>
+                <div class="text-gray-500">@Barackobama . oct 3</div>
+              </div>
+              <div class="item flex gap-2 text-gray-500 ">
+                <span class="material-symbols-outlined cursor-pointer"> Explore</span>
+                <span class="material-symbols-outlined cursor-pointer"> pending</span>
+              </div>
+            </div>
+            <p class="font-medium text-sm">
+              The best decision I ever made was marrying you, @MichelleObama .
+              For 33 years, I've admired your strength, grace, and determination
+              — and the fact that you look so good doing it all. Happy
+              anniversary!
+            </p>
+            <div class="imgpost my-1">
+              <img src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg" alt="image" class="rounded-lg cursor-pointer">
+            </div>
+            <div class="icons flex justify-between  text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+
+                            </div>
+          </div>
+        </div>
+        <div class="posts border-b-gray-600 border-b-[1px] mx-2 my-2 flex gap-4">
+          <div class="profile">
+            <img
+              src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+              alt="image"
+              class="w-[10rem] h-12 rounded-full cursor-pointer"
+            />
+          </div>
+          <div class="content flex flex-col gap-1">
+            <div class="head flex justify-between">
+              <div class="name flex gap-1 cursor-pointer">
+                <div>Barack Obama</div>
+                <div class="text-gray-500">@Barackobama . oct 3</div>
+              </div>
+              <div class="item flex gap-2 text-gray-500 ">
+                <span class="material-symbols-outlined cursor-pointer"> Explore</span>
+                <span class="material-symbols-outlined cursor-pointer"> pending</span>
+              </div>
+            </div>
+            <p class="font-medium text-sm">
+              The best decision I ever made was marrying you, @MichelleObama .
+              For 33 years, I've admired your strength, grace, and determination
+              — and the fact that you look so good doing it all. Happy
+              anniversary!
+            </p>
+            <div class="imgpost my-1">
+              <img src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg" alt="image" class="rounded-lg cursor-pointer">
+            </div>
+            <div class="icons flex justify-between  text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+
+                            </div>
+          </div>
+        </div>
+        <div class="posts border-b-gray-600 border-b-[1px] mx-2 my-2 flex gap-4">
+          <div class="profile">
+            <img
+              src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+              alt="image"
+              class="w-[10rem] h-12 rounded-full cursor-pointer"
+            />
+          </div>
+          <div class="content flex flex-col gap-1">
+            <div class="head flex justify-between">
+              <div class="name flex gap-1 cursor-pointer">
+                <div>Barack Obama</div>
+                <div class="text-gray-500">@Barackobama . oct 3</div>
+              </div>
+              <div class="item flex gap-2 text-gray-500 ">
+                <span class="material-symbols-outlined cursor-pointer"> Explore</span>
+                <span class="material-symbols-outlined cursor-pointer"> pending</span>
+              </div>
+            </div>
+            <p class="font-medium text-sm">
+              The best decision I ever made was marrying you, @MichelleObama .
+              For 33 years, I've admired your strength, grace, and determination
+              — and the fact that you look so good doing it all. Happy
+              anniversary!
+            </p>
+            <div class="imgpost my-1">
+              <img src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg" alt="image" class="rounded-lg cursor-pointer">
+            </div>
+            <div class="icons flex justify-between  text-sm text-gray-600">
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        chat_bubble
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        repeat
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        Favorite
+                                    </span> 1k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                                    <span class="material-symbols-outlined">
+                                        bar_chart
+                                    </span> 1k
+                                </div>
+
+                            </div>
+          </div>
+        </div>
+      </div>
+      <div class="third w-[70%] hidden xl:block">
+        <div class="search mb-3 mx-5 sticky top-0 z-10 w-full bg-black">
+          <input
+            type="text"
+            class="w-[70%] rounded-full border-gray-500 border-[1px] bg-[#16181c] text-white px-4 py-2"
+            placeholder="Search"
+          />
+        </div>
+        <div
+          class="subscription w-[70%] px-4 py-2 flex flex-col gap-1 mx-5 border-gray-500 border-[1px] bg-[#16181c] rounded-xl "
+        >
+          <h3 class="font-bold text-lg">subscribe to Premium</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias,
+            tempore.
+          </p>
+          <button
+            class="w-fit bg-blue-400 text-white rounded-full px-4 py-2 font-bold hover:bg-blue-600 my-2"
+          >
+            Subscribe
+          </button>
+        </div>
+
+        <div
+          class="today w-[70%] py-2 flex flex-col gap-4 mx-5 border-gray-500 border-[1px] bg-[#16181c] rounded-xl m-3"
+        >
+          <div class="head flex justify-between items-center px-4">
+            <h3 class="font-bold text-lg">Today's News</h3>
+            <span class="material-symbols-outlined"> close </span>
+          </div>
+
+          <div class="card hover:bg-gray-800 cursor-pointer px-4 py-2">
+            <p class="text-sm font-bold">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Distinctio, libero!
+            </p>
+            <div
+              class="reactions flex items-center gap-2 text-[14px] text-gray-400"
+            >
+              <img
+                src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+                alt="profile"
+                class="w-6 h-6 rounded-full"
+              />
+              <span>12 hours ago · News · 39.9K posts</span>
+            </div>
+          </div>
+          <div class="card hover:bg-gray-800 cursor-pointer px-4 py-2">
+            <p class="text-sm font-bold">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Distinctio, libero!
+            </p>
+            <div
+              class="reactions flex items-center gap-2 text-[14px] text-gray-400"
+            >
+              <img
+                src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+                alt="profile"
+                class="w-6 h-6 rounded-full"
+              />
+              <span>12 hours ago · News · 39.9K posts</span>
+            </div>
+          </div>
+          <div class="card hover:bg-gray-800 cursor-pointer px-4 py-2">
+            <p class="text-sm font-bold">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Distinctio, libero!
+            </p>
+            <div
+              class="reactions flex items-center gap-2 text-[14px] text-gray-400"
+            >
+              <img
+                src="https://pbs.twimg.com/profile_images/1828484246845222912/czWVz0yb_400x400.jpg"
+                alt="profile"
+                class="w-6 h-6 rounded-full"
+              />
+              <span>12 hours ago · News · 39.9K posts</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="happens w-[70%] py-2 flex flex-col gap-4 mx-5 border-gray-500 border-[1px] bg-[#16181c] rounded-xl m-3 sticky top-[-70vh] z-0 xl:top-[-90vh]"
+        >
+          <h3 class="px-4 font-bold">What's happening</h3>
+          <div
+            class="card flex gap-3 px-4 hover:bg-gray-800 cursor-pointer py-2"
+          >
+            <img
+              src="https://pbs.twimg.com/semantic_core_img/1971242677946433536/FNSCHhzr?format=png&name=240x240"
+              alt="live_image"
+              class="w-16 h-16 rounded-xl"
+            />
+            <div class="content flex flex-col">
+              <p class="text-sm font-bold">
+                Paris Fashion Week 2025 Womenswear SS26
+              </p>
+              <span class="text-sm text-gray-400"> Live</span>
+            </div>
+          </div>
+          <div
+            class="card flex flex-col px-4 hover:bg-gray-800 cursor-pointer py-2"
+          >
+            <div
+              class="upp flex justify-between items-center text-[12px] cursor-pointer text-gray-400"
+            >
+              <div>Trending in India</div>
+              <span class="material-symbols-outlined text-[18px]">
+                pending
+              </span>
+            </div>
+            <h3 class="font-bold">Usain Bolt</h3>
+            <p class="text-sm text-gray-400">50.4K Tweets</p>
+          </div>
+          <div
+            class="card flex flex-col px-4 hover:bg-gray-800 cursor-pointer py-2"
+          >
+            <div
+              class="upp flex justify-between items-center text-[12px] cursor-pointer text-gray-400"
+            >
+              <div>Trending in India</div>
+              <span class="material-symbols-outlined text-[18px]">
+                pending
+              </span>
+            </div>
+            <h3 class="font-bold">Usain Bolt</h3>
+            <p class="text-sm text-gray-400">50.4K Tweets</p>
+          </div>
+          <div
+            class="card flex flex-col px-4 hover:bg-gray-800 cursor-pointer py-2"
+          >
+            <div
+              class="upp flex justify-between items-center text-[12px] cursor-pointer text-gray-400"
+            >
+              <div>Trending in India</div>
+              <span class="material-symbols-outlined text-[18px]">
+                pending
+              </span>
+            </div>
+            <h3 class="font-bold">Usain Bolt</h3>
+            <p class="text-sm text-gray-400">50.4K Tweets</p>
+          </div>
+          <div
+            class="card flex flex-col px-4 hover:bg-gray-800 cursor-pointer py-2"
+          >
+            <div
+              class="upp flex justify-between items-center text-[12px] cursor-pointer text-gray-400"
+            >
+              <div>Trending in India</div>
+              <span class="material-symbols-outlined text-[18px]">
+                pending
+              </span>
+            </div>
+            <h3 class="font-bold">Usain Bolt</h3>
+            <p class="text-sm text-gray-400">50.4K Tweets</p>
+          </div>
+
+          <div
+            class="button px-4 py-2 hover:bg-gray-800 cursor-pointer rounded-b-lg"
+          >
+            <p class="text-sm text-blue-600 underline cursor-pointer">
+              Show more
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="follow w-[70%] flex flex-col gap-4 mx-5 border-gray-500 border-[1px] bg-[#16181c] rounded-xl m-3 sticky top-[19vh] xl:top-[13vh]"
+        >
+          <h3 class="font-bold px-4 pt-2">Who to follow</h3>
+          <div
+            class="card1 flex items-center gap-3 hover:bg-gray-800 cursor-pointer px-4 py-2 mb-2"
+          >
+            <img
+              src="https://pbs.twimg.com/profile_images/1677636815606648832/axEaSSRr_400x400.jpg"
+              alt="img"
+              class="w-12 h-10 rounded-full"
+            />
+            <div class="name flex flex-col">
+              <div class="font-bold text-sm">Sachin Tendulkar</div>
+              <div class="text-sm text-gray-400">@sachin_rt</div>
+            </div>
+            <button
+              class="bg-white text-black rounded-full px-4 py-1 font-bold hover:bg-gray-200 flex justify-end items-end"
+            >
+              Follow
+            </button>
+          </div>
+          <div
+            class="card1 flex items-center gap-3 hover:bg-gray-800 cursor-pointer px-4 py-2 mb-2"
+          >
+            <img
+              src="https://pbs.twimg.com/profile_images/1677636815606648832/axEaSSRr_400x400.jpg"
+              alt="img"
+              class="w-12 h-10 rounded-full"
+            />
+            <div class="name flex flex-col">
+              <div class="font-bold text-sm">Sachin Tendulkar</div>
+              <div class="text-sm text-gray-400">@sachin_rt</div>
+            </div>
+            <button
+              class="bg-white text-black rounded-full px-4 py-1 font-bold hover:bg-gray-200 flex justify-end items-end"
+            >
+              Follow
+            </button>
+          </div>
+          <div
+            class="card1 flex items-center gap-3 hover:bg-gray-800 cursor-pointer px-4 py-2 mb-2"
+          >
+            <img
+              src="https://pbs.twimg.com/profile_images/1677636815606648832/axEaSSRr_400x400.jpg"
+              alt="img"
+              class="w-12 h-10 rounded-full"
+            />
+            <div class="name flex flex-col">
+              <div class="font-bold text-sm">Sachin Tendulkar</div>
+              <div class="text-sm text-gray-400">@sachin_rt</div>
+            </div>
+            <button
+              class="bg-white text-black rounded-full px-4 py-1 font-bold hover:bg-gray-200 flex justify-end items-end"
+            >
+              Follow
+            </button>
+          </div>
+          <div
+            class="button px-4 py-2 hover:bg-gray-800 cursor-pointer rounded-b-lg"
+          >
+            <p class="text-sm text-blue-600 underline cursor-pointer">
+              Show more
+            </p>
+          </div>
+        </div>
+        <div
+          class="terms m-3 text-xs text-gray-500 px-3 w-[80%] py-5 space-y-1 sticky top-[80vh] xl:top-[80vh]"
+        >
+          <span class="hover:underline cursor-pointer mr-2"
+            >Terms of Service</span
+          >
+          <span class="hover:underline cursor-pointer mr-2"
+            >Privacy Policy</span
+          >
+          <span class="hover:underline cursor-pointer mr-2">Cookie Policy</span>
+          <span class="hover:underline cursor-pointer mr-2">Accessibility</span>
+          <span class="hover:underline cursor-pointer mr-2">Ads info</span>
+          <span class="hover:underline cursor-pointer mr-2">More</span>
+          <span class="hover:underline cursor-pointer mr-2"
+            >© 2024 X Corp.</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
